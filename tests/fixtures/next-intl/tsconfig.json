@@ -1,0 +1,4 @@
+{
+  // comments are allowed here, as in a real tsconfig
+  "compilerOptions": { "jsx": "preserve", "baseUrl": ".", "paths": { "@/*": ["./*"] } }
+}

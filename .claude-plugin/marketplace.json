@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "clarencewooten-skills",
+  "description": "Claude Code skills by Clarence Wooten, built while running CoFounder.AI.",
+  "owner": { "name": "Clarence Wooten" },
+  "plugins": [
+    {
+      "name": "declutter",
+      "description": "Take a copy-heavy page from self-explanatory to self-evident: inventory every visible string, protect what must stay, cut or convert the rest into interface, and approve a before/after mockup before any file changes.",
+      "author": { "name": "Clarence Wooten" },
+      "source": "./plugins/declutter",
+      "category": "design",
+      "homepage": "https://github.com/clarencewooten/claude-skills/tree/main/plugins/declutter"
+    }
+  ]
+}

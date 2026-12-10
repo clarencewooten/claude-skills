@@ -1,0 +1,16 @@
+{
+  "title": "Settings",
+  "intro": "Welcome to your settings! Here you can manage your account, notifications and plan.",
+  "save": "Click here to save all of your changes",
+  "plan": { "renews": "Your Pro plan renews on {date} for $29/month." },
+  "notifications": {
+    "heading": "Notifications",
+    "description": "Notifications let you choose which notifications you receive.",
+    "digest": {
+      "label": "Weekly digest",
+      "hint": "Simply toggle this switch to turn the weekly digest on or off."
+    },
+    "channel": { "email": "Email", "sms": "Text message" },
+    "count": "{count, plural, one {# notification} other {# notifications}}"
+  }
+}

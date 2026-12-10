@@ -1,0 +1,118 @@
+{
+  "surface": "Acme Settings",
+  "env": "localhost (examples/declutter/before.html)",
+  "captured": "2026-12-10",
+  "appTheme": "light",
+  "kit": {
+    "bg": "#f4f5f7",
+    "card": "#ffffff",
+    "text": "#16181d",
+    "muted": "#6b7280",
+    "accent": "#2f5bea"
+  },
+  "sections": [
+    {
+      "id": "notifications",
+      "name": "Notifications",
+      "before": "shots/notifications.png",
+      "after": "after/notifications.html"
+    },
+    {
+      "id": "plan",
+      "name": "Plan and save",
+      "before": "shots/plan.png",
+      "after": "after/plan.html"
+    }
+  ],
+  "changes": [
+    {
+      "id": 1,
+      "section": "notifications",
+      "before": "Welcome to your settings! Here you can manage your account, notifications and plan.",
+      "after": null,
+      "verdict": "Cut",
+      "rule": "C1",
+      "why": "Happy talk; the title and the cards already say what the page holds."
+    },
+    {
+      "id": 2,
+      "section": "notifications",
+      "before": "Notifications let you choose which notifications you receive.",
+      "after": null,
+      "verdict": "Cut",
+      "rule": "C3",
+      "why": "Restates the heading."
+    },
+    {
+      "id": 3,
+      "section": "notifications",
+      "before": "Simply toggle this switch to turn the weekly digest on or off.",
+      "after": "A summary of the week's activity, every Monday",
+      "verdict": "Shorten",
+      "rule": "S8",
+      "why": "Say what happens when it's on, not how a switch works."
+    },
+    {
+      "id": 4,
+      "section": "notifications",
+      "before": "Please enter the email address where you would like to receive updates",
+      "after": "Send to (label), you@company.com (example)",
+      "verdict": "Convert",
+      "rule": "P6, T3",
+      "why": "A placeholder was doing a label's job; it disappears on typing."
+    },
+    {
+      "id": 5,
+      "section": "notifications",
+      "before": "Status: You are currently subscribed to email notifications",
+      "after": "On (badge)",
+      "verdict": "Convert",
+      "rule": "T5",
+      "why": "A status sentence becomes a badge next to the setting it describes."
+    },
+    {
+      "id": 6,
+      "section": "notifications",
+      "before": "Pro tip: You can always come back to this page later to change your settings.",
+      "after": null,
+      "verdict": "Cut",
+      "rule": "C5",
+      "why": "Decorative callout with no task-critical fact."
+    },
+    {
+      "id": 7,
+      "section": "plan",
+      "before": "Click here to save all of your changes",
+      "after": "Save changes",
+      "verdict": "Shorten",
+      "rule": "S3, T9",
+      "why": "Verb first, two words; the button is the instruction."
+    }
+  ],
+  "proposals": [
+    {
+      "id": "P1",
+      "before": "Are you sure? This can't be undone. [Yes]",
+      "after": "Delete the Acme workspace? This permanently deletes 12 projects and can't be undone. [Delete workspace] [Keep it]",
+      "rule": "P4",
+      "why": "Destructive copy is never cut, only made plainer: name the object, the consequence, and buttons by outcome."
+    }
+  ],
+  "kept": [
+    {
+      "text": "Your Pro plan renews on Jan 1 for $29/month.",
+      "rule": "P1",
+      "why": "Price and renewal stay word for word."
+    },
+    {
+      "text": "Weekly digest",
+      "rule": "P6",
+      "why": "Visible input label."
+    },
+    {
+      "text": "Change plan",
+      "rule": "V1",
+      "why": "Already a two-word, verb-first button; no rule matched."
+    }
+  ]
+}

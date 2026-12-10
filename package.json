@@ -1,0 +1,12 @@
+{
+  "name": "clarencewooten-claude-skills",
+  "private": true,
+  "description": "Dev tooling for the skills in this repo. The skills themselves need no install.",
+  "type": "module",
+  "scripts": { "test": "node --test tests/*.test.mjs" },
+  "devDependencies": {
+    "@formatjs/icu-messageformat-parser": "^2.9.0",
+    "typescript": "^5.6.0"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "declutter",
+  "version": "1.0.0",
+  "description": "Take a copy-heavy page from self-explanatory to self-evident, with a before/after review you approve before any file changes.",
+  "author": { "name": "Clarence Wooten" },
+  "homepage": "https://github.com/clarencewooten/claude-skills/tree/main/plugins/declutter",
+  "repository": "https://github.com/clarencewooten/claude-skills",
+  "license": "MIT",
+  "keywords": ["ux-writing", "copy", "content-design", "ui", "declutter", "accessibility", "i18n"]
+}
