@@ -41,7 +41,7 @@ copy at checkout. `/declutter` handles both sides of that.
 /declutter app/settings/page.tsx
 ```
 
-![The review page: a marked screenshot of the live page beside a numbered mockup of the redesign](examples/declutter/review.png)
+[![The review page: a marked screenshot of the live page beside a numbered mockup of the redesign](examples/declutter/review.png)](https://clarencewooten.github.io/claude-skills/examples/declutter/review/)
 
 **What it does**
 
@@ -58,8 +58,9 @@ copy at checkout. `/declutter` handles both sides of that.
 4. **Applies only what you approved,** re-translates the keys it changed, and runs an accessibility and i18n guardrail
    check on the diff.
 
-Try the review page from the screenshot: open [`examples/declutter/review/index.html`](examples/declutter/review/index.html)
-in a browser. It was built from [`before.html`](examples/declutter/before.html), a deliberately wordy demo page.
+**[Try the live review page →](https://clarencewooten.github.io/claude-skills/examples/declutter/review/)** Untick a
+change and press Copy approval. It was built from [`before.html`](examples/declutter/before.html), a deliberately wordy
+demo page.
 
 **Make it yours.** Copy [`house-rules.example.md`](plugins/declutter/skills/declutter/house-rules.example.md) to
 `.claude/declutter.md` in your project. List the product names that must never be shortened, where your UI primitives
